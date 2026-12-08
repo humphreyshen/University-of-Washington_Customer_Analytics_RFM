@@ -1,0 +1,23 @@
+# ---- Secrets / environment ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Large raw data (unzip data/DMEF DATA SET 15.zip to restore) ----
+data/DMEF DATA SET 15/3_DMEF_mailfile.txt
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
