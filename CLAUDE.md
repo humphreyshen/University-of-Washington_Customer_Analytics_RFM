@@ -13,7 +13,7 @@ BUS 513 Customer Analytics (University of Washington) final project. Business qu
    unzip -n "data/DMEF DATA SET 15.zip" -d "data/DMEF DATA SET 15" -x "__MACOSX/*"
    ```
 2. **Customer table** — `Others Code/build_customer_table.py` (and `.ipynb` twin) cleans orders and writes `customer_table.csv` + `clean_orders.csv`. Note: it reads inputs from and writes outputs to **its own folder** (`DATA_DIR = dirname(__file__)`), not `data/` or `output/`; the committed copies live in `output/`.
-3. **Analysis** — `main_RFM.ipynb` (run from the project root) reads `output/customer_table.csv`, scores RFM via `utils/rfm_utils.py`, and writes `output/rfm_score.csv`, `output/Lifts_Gains.csv`, `output/Gains_Table.csv`.
+3. **Analysis** — `main_RFM.ipynb` (run from the project root) reads `output/customer_table.csv`, scores RFM via `utils/rfm_utils.py`, and writes `output/rfm_score.csv`, `output/Lifts_Gains.csv`, `output/Gains_Table.csv`, and (Section 7.4, 70/30 customer split matching the ML notebooks: `test_size=0.30, stratify=buyer, random_state=42`) `output/Gains_Table_Test.csv`.
 
 ## Key design decisions (keep consistent)
 
